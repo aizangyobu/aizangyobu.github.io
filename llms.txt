@@ -1,0 +1,22 @@
+---
+permalink: /llms.txt
+---
+# {{ site.title }}
+
+> {{ site.description | strip_newlines }}
+
+このサイトは記事の正本です。各記事は結論先行で、実際に作った仕組みの手順と、記事末のよくある質問を含みます。
+
+## 記事
+{% for post in site.posts %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | strip_newlines }}
+{% endfor %}
+## 連載
+{% for page in site.pages %}{% if page.layout == "series" %}
+- [{{ page.title }}]({{ site.url }}{{ page.url }}): {{ page.description | strip_newlines }}
+{% endif %}{% endfor %}
+## その他
+
+- [部長について]({{ site.url }}/profile/): 書き手の紹介
+- [新着記事フィード]({{ site.url }}/feed.xml): Atomフィード
+- [サイトマップ]({{ site.url }}/sitemap.xml): 全URLの一覧

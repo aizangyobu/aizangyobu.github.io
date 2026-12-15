@@ -28,7 +28,11 @@ description: "AI残業部の部長の紹介。会社で仕事を任されすぎ�
 
 - 記事の連載: [note（AI残業部）]({{ site.channels.note }})
 - 日々の実況: [X（AI残業部長）]({{ site.channels.x }})
-- まとめて読みたい方へ: [Zenn本『残業は、AIがする。 — Claude Code実践入門』]({{ site.channels.zenn_book }})
+- まずは無料の雛形から: [CLAUDE.md雛形（無料版・BOOTH）]({{ site.channels.booth_item }})
+- 記入例まで見たい方へ: [CLAUDE.md雛形 完全版：記入例と派生パターン付き（note・300円）]({{ site.channels.note_paid }})。雛形の本体は無料版と共通です
+- 権限設定を仕事の形に組み替えたい方へ: [権限設定テンプレ完全版：用途別4パターンと仕分けチェックリスト付き（note・300円）]({{ site.channels.note_paid2 }})。初期値は連載の無料記事に置いてあります
+- まとめて読みたい方へ: [Zenn本『残業は、AIがする。 — Claude Code実践入門』（500円、はじめに〜第3章は無料）]({{ site.channels.zenn_book }})
+- 応援いただける方へ: [OFUSE]({{ site.channels.ofuse }})。読んで使ってもらえるだけでも十分うれしいです
 
 ## よくある質問
 

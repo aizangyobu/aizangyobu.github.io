@@ -1,22 +1,17 @@
 # AI残業部 — サイト設定（Jekyll / GitHub Pages）
-# 状態: ソース構築のみ。未公開。DNS設定・公開は行っていない。
-#
-# 【カスタムドメイン適用時のメモ（aizangyobu.com は取得済み。今回は適用しない）】
-# 1. 下の url を有効化し、baseurl は "" のままにする:
-#      url: "https://aizangyobu.com"
-# 2. リポジトリ直下に CNAME ファイルを置き、中身を1行だけにする:
-#      aizangyobu.com
-#    （今回は CNAME ファイル自体を作成しない。適用時に新規作成すること）
-# 3. DNS側で GitHub Pages 向けレコードを設定する（この作業は別途、公開判断の後に行う）。
-# 4. 適用後に Search Console / GA の登録と XML サイトマップの確認を行う（戦略文書 S6）。
+# 状態: aizangyobu.com で公開中（2026-11-20 DNS設定、2026-11-21 HTTPS正常化）。
+# カスタムドメインは適用済み: url は https://aizangyobu.com、baseurl は ""、
+# リポジトリ直下の CNAME（aizangyobu.com）をデプロイ時に必ず含めること。
+# Search Console / GA の登録と XML サイトマップの確認は戦略文書 S6 を参照。
 
 title: AI残業部
 tagline: 残業は、AIがする。
 description: "残業は、AIがする。AI残業部は、Claude Codeで業務をAI駆動化する実践メディアです。誰でも使える活用術（実際に作った仕組み）と、安全に任せるためのルールを、結論先行・一次情報つきで発信します。"
 lang: ja_JP
+timezone: Asia/Tokyo
 author: AI残業部 編集部
 
-# カスタムドメイン未適用のため url は空。適用時は上のメモに従って設定する。
+# カスタムドメイン適用済み（2026-11-20 DNS設定、2026-11-21 HTTPS正常化）
 url: "https://aizangyobu.com"
 baseurl: ""
 
@@ -45,6 +40,10 @@ channels:
   zenn: "https://zenn.dev/aizangyobu"
   x: "https://x.com/AiZangyobucho"
   booth: "https://ai-zangyobu.booth.pm/"
+  booth_item: "https://ai-zangyobu.booth.pm/items/9143981"
+  note_paid: "https://note.com/aizangyobu/n/n994b1d864ef6"
+  note_paid2: "https://note.com/aizangyobu/n/nc13cd0665b5b"
+  ofuse: "https://ofuse.me/aizangyobu"
   suzuri: "https://suzuri.jp/aizangyobu"
   youtube: "https://www.youtube.com/@aizangyobu"
 

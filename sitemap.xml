@@ -1,0 +1,19 @@
+---
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for post in site.posts %}
+  <url>
+    <loc>{{ site.url }}{{ post.url }}</loc>
+    <lastmod>{{ post.updated | default: post.date | date_to_xmlschema }}</lastmod>
+  </url>
+{% endfor %}
+{% for page in site.pages %}
+{% if page.url contains '.html' or page.url contains '.xml' or page.url contains '.txt' or page.noindex %}{% else %}
+  <url>
+    <loc>{{ site.url }}{{ page.url }}</loc>
+  </url>
+{% endif %}
+{% endfor %}
+</urlset>
