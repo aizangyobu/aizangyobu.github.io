@@ -108,6 +108,13 @@ pre code { background: transparent; padding: 0; }
 .faq-item h3 { margin-bottom: 4px; }
 .faq-item p { margin-top: 0; }
 .related { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+.funnel { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+.funnel ul { list-style: none; padding: 0; }
+.funnel li { margin: 8px 0; }
+.funnel-steps ol { padding-left: 22px; }
+.funnel-steps li { margin: 14px 0; }
+.funnel-steps .channel-desc { display: block; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+.funnel-support { font-size: 13.5px; color: var(--ink-soft); }
 .related ul, .post-list { list-style: none; padding: 0; }
 .related li, .post-list li { margin: 8px 0; }
 .post-list-meta { display: block; font-size: 12.5px; color: var(--ink-soft); }
