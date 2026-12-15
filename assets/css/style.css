@@ -158,3 +158,5 @@ img { max-width: 100%; height: auto; }
 .hero-photo { margin: 20px 0 24px; }
 .hero-photo img { display: block; border-radius: 6px; }
 .page-body img { display: block; border-radius: 6px; margin: 20px 0; }
+
+.breadcrumb { font-size: 0.85em; margin-bottom: 8px; }
