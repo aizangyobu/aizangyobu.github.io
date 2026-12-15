@@ -1,6 +1,7 @@
 ---
 layout: series
 title: 部室の道具箱
+seo_title: "Claude Codeテンプレート・チェックリスト集「部室の道具箱」"
 series: 部室の道具箱
 permalink: /series/dogubako/
 description: "そのまま使えるテンプレートとチェックリストの置き場。記事で作った仕組みを道具としてまとめ直します。"

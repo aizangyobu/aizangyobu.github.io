@@ -1,6 +1,7 @@
 ---
 layout: series
 title: 代行前の安全確認
+seo_title: "Claude Codeを安全に使うための連載「代行前の安全確認」"
 series: 代行前の安全確認
 permalink: /series/anzen-kakunin/
 description: "AIに仕事を任せる前に確認するセキュリティの連載。権限、秘密情報、プロンプトインジェクション対策、MCPの選定を扱います。"

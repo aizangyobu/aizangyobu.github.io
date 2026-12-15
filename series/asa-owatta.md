@@ -1,6 +1,7 @@
 ---
 layout: series
 title: 朝には終わってた
+seo_title: "Claude Code定期実行・夜間自動化の連載「朝には終わってた」"
 series: 朝には終わってた
 permalink: /series/asa-owatta/
 description: "定期実行・自動化の事例の連載。夜の間に終わらせておく仕組みと、その作り方を紹介します。"

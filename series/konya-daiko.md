@@ -1,6 +1,7 @@
 ---
 layout: series
 title: 今夜の残業代行
+seo_title: "Claude Code活用レシピ連載「今夜の残業代行」"
 series: 今夜の残業代行
 permalink: /series/konya-daiko/
 description: "Claude Codeの活用レシピの連載。身近な仕事に対して実際に作った仕組みと手順を紹介します。"
