@@ -36,7 +36,7 @@
   gtag('config', '{{ site.ga4_id }}');
 </script>
 {% endif %}
-<!-- 構造化データ: Organization（sameAs で各チャネルを接続する。戦略文書 A9） -->
+<!-- 構造化データ: Organization -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,7 +91,7 @@
 }
 </script>
 {% if page.faq and page.faq.size > 0 %}
-<!-- 構造化データ: FAQPage（記事末に表示している「よくある質問」と同一内容。AIO/SEO戦略でFAQPageは任意項目だが、表示済みFAQがあるため機械可読化する） -->
+<!-- 構造化データ: FAQPage -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
