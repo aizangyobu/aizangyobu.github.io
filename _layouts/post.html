@@ -26,10 +26,28 @@ layout: default
   </section>
   {% endif %}
 
+  {% comment %}前後は日付昇順（同日はsite.postsの並び＝連載順を保持）で決める。page.previous/nextは同日記事で順序が崩れるため使わない{% endcomment %}
+  {% assign ordered = site.posts | sort: "date" %}
+  {% assign cur_idx = 0 %}
+  {% for p in ordered %}{% if p.url == page.url %}{% assign cur_idx = forloop.index %}{% endif %}{% endfor %}
+  {% assign older_idx = cur_idx | minus: 2 %}
+  {% assign older_post = ordered[older_idx] %}
+  {% assign newer_post = ordered[cur_idx] %}
+  {% if cur_idx > 1 or newer_post %}
+  <nav class="prev-next" aria-label="前後の記事">
+    <ul>
+      {% if cur_idx > 1 %}<li>前の記事: <a href="{{ older_post.url | relative_url }}">{{ older_post.title }}</a></li>{% endif %}
+      {% if newer_post %}<li>次の記事: <a href="{{ newer_post.url | relative_url }}">{{ newer_post.title }}</a></li>{% endif %}
+    </ul>
+  </nav>
+  {% endif %}
+
+  {% assign related = nil %}
   {% if page.categories %}
   {% assign primary = page.categories | first %}
   {% assign related = site.posts | where_exp: "p", "p.categories contains primary" | where_exp: "p", "p.url != page.url" %}
-  {% if related.size > 0 %}
+  {% endif %}
+  {% if related and related.size > 0 %}
   <nav class="related">
     <h2>同じシリーズの記事</h2>
     <ul>
@@ -38,6 +56,25 @@ layout: default
       {% endfor %}
     </ul>
   </nav>
+  {% else %}
+  {% assign fallback = site.posts | where_exp: "p", "p.url != page.url" %}
+  <nav class="related">
+    <h2>あわせて読みたい記事</h2>
+    <ul>
+      {% for p in fallback limit: 5 %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
   {% endif %}
-  {% endif %}
+
+  <section class="funnel">
+    <h2>動画と連載でも読めます</h2>
+    <ul>
+      <li>入門編は動画（長尺）でも見られます: <a href="https://youtu.be/vzxyP0H5p1w">Claude Codeはじめの一歩（YouTube）</a></li>
+      <li>夜勤の仕組みは、note の連載「AI残業部」でも書いています。<a href="https://note.com/aizangyobu/n/ndc6e85defd3c">第0夜</a>からどうぞ。</li>
+    </ul>
+  </section>
+
+  {% include funnel.html %}
 </article>
