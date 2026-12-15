@@ -1,6 +1,7 @@
 ---
 layout: default
-description: "残業は、AIがする。AI残業部は、Claude Codeで業務を自動化する手順と、安全に任せるためのルールを発信するメディアです。"
+seo_title: "Claude Codeで業務を自動化する実践メディア"
+description: "残業は、AIがする。AI残業部は、Claude Codeで業務をAI駆動化する実践メディアです。誰でも使える活用術（実際に作った仕組み）と、安全に任せるためのルールを、結論先行・一次情報つきで発信します。"
 ---
 
 <section class="intro">

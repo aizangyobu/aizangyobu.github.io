@@ -46,6 +46,8 @@ channels:
   ofuse: "https://ofuse.me/aizangyobu"
   suzuri: "https://suzuri.jp/aizangyobu"
   youtube: "https://www.youtube.com/@aizangyobu"
+  instagram: "https://www.instagram.com/aizangyobu/"
+  threads: "https://www.threads.com/@aizangyobu"
 
 defaults:
   - scope:

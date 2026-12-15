@@ -8,13 +8,13 @@ permalink: /llms.txt
 このサイトは記事の正本です。各記事は結論先行で、実際に作った仕組みの手順と、記事末のよくある質問を含みます。
 
 ## 記事
-{% for post in site.posts %}
+{% assign ordered_posts = site.posts | sort: "date" %}{% for post in ordered_posts %}
 - [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | strip_newlines }}
 {% endfor %}
 ## 連載
-{% for page in site.pages %}{% if page.layout == "series" %}
+{% for series_name in site.series_order %}{% for page in site.pages %}{% if page.layout == "series" and page.series == series_name %}
 - [{{ page.title }}]({{ site.url }}{{ page.url }}): {{ page.description | strip_newlines }}
-{% endif %}{% endfor %}
+{% endif %}{% endfor %}{% endfor %}
 ## その他
 
 - [部長について]({{ site.url }}/profile/): 書き手の紹介
