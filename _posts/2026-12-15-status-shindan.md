@@ -156,9 +156,9 @@ System diagnosticsの欄がなければ、それで終わりです。「今週�
 
 ## 関連記事
 
-- 第6夜「『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする」: https://aizangyobu.com/articles/agent-skills/ （部品を増やす仕組み）
-- 第7夜「寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる」: https://aizangyobu.com/articles/teiki-jikkou/ （夜に回す仕組み）
-- 第8夜「夜勤が『勝手に動いた』ら、どう気づくか：行動ログ3点セットの作り方」: https://aizangyobu.com/articles/kodo-log/ （確かめる仕組みと、記録の置き場所）
+- [第6夜「『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする」](https://aizangyobu.com/articles/agent-skills/) （部品を増やす仕組み）
+- [第7夜「寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる」](https://aizangyobu.com/articles/teiki-jikkou/) （夜に回す仕組み）
+- [第8夜「夜勤が『勝手に動いた』ら、どう気づくか：行動ログ3点セットの作り方」](https://aizangyobu.com/articles/kodo-log/) （確かめる仕組みと、記録の置き場所）
 
 ## 次回予告
 

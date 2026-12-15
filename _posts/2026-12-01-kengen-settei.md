@@ -2,7 +2,7 @@
 layout: post
 title: "Claude Codeの権限設定：許可・確認・禁止の分け方｜Claude Code第5夜"
 date: 2026-12-01
-categories: [今夜の残業代行]
+categories: [今夜の残業代行, 代行前の安全確認]
 difficulty: "夜勤（実践）"
 tags: [権限設定, settings.json, 安全]
 description: "Claude Codeの権限設定は、任せていい範囲を許可・確認・禁止の3つの箱に分けてsettings.jsonに書くことです。箱ごとの入れ方、仕分けの早見表と初期値の完成形、夜勤で止まらない設定までまとめました。"
@@ -188,8 +188,8 @@ Claude Codeの公式ドキュメント（権限設定のページ）によると
 
 ## 関連記事
 
-- 第3夜「Planモードで『いきなり書き換え』を防ぐ」: https://aizangyobu.com/articles/plan-mode/ （計画の確認と権限の関係。書き換える前に段取りを見る仕組み）
-- 第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」: https://aizangyobu.com/articles/claude-md/ （秘密情報を読ませない約束事をCLAUDE.mdに書く話）
+- [第3夜「Planモードで『いきなり書き換え』を防ぐ」](https://aizangyobu.com/articles/plan-mode/) （計画の確認と権限の関係。書き換える前に段取りを見る仕組み）
+- [第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」](https://aizangyobu.com/articles/claude-md/) （秘密情報を読ませない約束事をCLAUDE.mdに書く話）
 - Zenn「Claude CodeのHooksでテストと整形を自動で回す」: https://zenn.dev/aizangyobu/articles/claude-code-hooks-jidouka （PreToolUseで危険なコマンドを止める、権限設定と組み合わせる仕組み）
 
 次に読む：第6夜「[『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする](https://aizangyobu.com/articles/agent-skills/)」

@@ -132,9 +132,9 @@ CLAUDE.mdは、セッションのたびに必ず読み込まれます。入れ�
 
 ## 関連記事
 
-- 第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」: https://aizangyobu.com/articles/claude-md/ （常駐させる約束事を書く話。本記事のスキルとは対になる置き場所）
-- 第3夜「Planモードで『いきなり書き換え』を防ぐ」: https://aizangyobu.com/articles/plan-mode/ （手順を渡す前に段取りを確認する仕組み。スキルを呼ぶ前の確認にも使える）
-- 第5夜「Claude Codeの権限設定：許可・確認・禁止の分け方」: https://aizangyobu.com/articles/kengen-settei/ （2026-12-01公開。スキルを任せる範囲の土台）
+- [第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」](https://aizangyobu.com/articles/claude-md/) （常駐させる約束事を書く話。本記事のスキルとは対になる置き場所）
+- [第3夜「Planモードで『いきなり書き換え』を防ぐ」](https://aizangyobu.com/articles/plan-mode/) （手順を渡す前に段取りを確認する仕組み。スキルを呼ぶ前の確認にも使える）
+- [第5夜「Claude Codeの権限設定：許可・確認・禁止の分け方」](https://aizangyobu.com/articles/kengen-settei/) （2026-12-01公開。スキルを任せる範囲の土台）
 
 次に読む：第7夜「[寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる](https://aizangyobu.com/articles/teiki-jikkou/)」
 
