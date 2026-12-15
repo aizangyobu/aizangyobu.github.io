@@ -2,6 +2,11 @@
 layout: default
 ---
 <article class="post">
+  {% assign primary_series = page.categories | first %}
+  {% case primary_series %}{% when "今夜の残業代行" %}{% assign series_url = "/series/konya-daiko/" %}{% when "代行前の安全確認" %}{% assign series_url = "/series/anzen-kakunin/" %}{% when "朝には終わってた" %}{% assign series_url = "/series/asa-owatta/" %}{% when "部室の道具箱" %}{% assign series_url = "/series/dogubako/" %}{% endcase %}
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="{{ '/' | relative_url }}">{{ site.title }}</a>{% if series_url %} &gt; <a href="{{ series_url | relative_url }}">{{ primary_series }}</a>{% endif %}
+  </nav>
   <h1 class="post-title">{{ page.title }}</h1>
   <p class="post-meta">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
@@ -19,8 +24,8 @@ layout: default
     <h2>よくある質問</h2>
     {% for item in page.faq %}
     <div class="faq-item">
-      <h3>{{ item.q }}</h3>
-      <p>{{ item.a }}</p>
+      <h3>{{ item.q | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</h3>
+      <p>{{ item.a | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</p>
     </div>
     {% endfor %}
   </section>
@@ -42,17 +47,23 @@ layout: default
   </nav>
   {% endif %}
 
-  {% assign related = nil %}
+  {% assign series_posts = nil %}
   {% if page.categories %}
   {% assign primary = page.categories | first %}
-  {% assign related = site.posts | where_exp: "p", "p.categories contains primary" | where_exp: "p", "p.url != page.url" %}
+  {% assign series_posts = site.posts | where_exp: "p", "p.categories contains primary" | sort: "date" %}
   {% endif %}
-  {% if related and related.size > 0 %}
+  {% if series_posts and series_posts.size > 1 %}
+  {% assign series_cur = 0 %}
+  {% for p in series_posts %}{% if p.url == page.url %}{% assign series_cur = forloop.index %}{% endif %}{% endfor %}
   <nav class="related">
     <h2>同じシリーズの記事</h2>
     <ul>
-      {% for p in related limit: 5 %}
+      {% for p in series_posts %}
+      {% assign dist = forloop.index | minus: series_cur %}
+      {% if dist < 0 %}{% assign dist = dist | times: -1 %}{% endif %}
+      {% if dist > 0 and dist <= 3 %}
       <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endif %}
       {% endfor %}
     </ul>
   </nav>

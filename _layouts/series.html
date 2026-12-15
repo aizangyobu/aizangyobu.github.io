@@ -9,7 +9,7 @@ layout: default
 
   <section class="series-list">
     <h2>このシリーズの記事</h2>
-    {% assign posts_in_series = site.posts | where_exp: "p", "p.categories contains page.series" %}
+    {% assign posts_in_series = site.posts | where_exp: "p", "p.categories contains page.series" | sort: "date" %}
     {% if posts_in_series.size > 0 %}
     <ul class="post-list">
       {% for post in posts_in_series %}
