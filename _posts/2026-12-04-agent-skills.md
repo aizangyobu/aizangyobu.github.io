@@ -6,10 +6,6 @@ categories: [今夜の残業代行]
 difficulty: "夜勤（実践）"
 tags: [Agent Skills, SKILL.md, 月次報告]
 description: "毎月同じ書類は、Claude Codeのスキル（Agent Skills）に手順をフォルダごと閉じ込めて呼ぶだけにできます。月次報告書を題材に、SKILL.mdの全文と置き場所、書類仕事を手動呼び出しにする設定をまとめました。"
-research:
-  query: "Claude Code スキル 作り方"
-  hypothesis: "コピペでそのまま使える実物（SKILL.md全文とフォルダ構成）付きの手順記事は、第2夜（雛形付き）・第5夜（設定例）と同型の実用記事として保存・スキを呼ぶ"
-  target_metric: "ビュー、スキ、保存（Web側では検索表示・AI引用も観測する）"
 faq:
   - q: "Claude Codeのスキルはどうやって作るのですか"
     a: "フォルダを1つ作って、`SKILL.md` を置くだけです。個人用なら `~/.claude/skills/<スキル名>/SKILL.md`、プロジェクト用なら `.claude/skills/<スキル名>/SKILL.md` です。先頭のフロントマターは全項目が任意で、`description`（何をして、いつ使うか）だけは書いておくのが推奨されています。詳しくは本文の「置き場所は2か所だけ」と、公式ドキュメント「Extend Claude with skills」（https://code.claude.com/docs/en/skills）をご覧ください。"

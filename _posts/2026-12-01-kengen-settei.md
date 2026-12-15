@@ -6,10 +6,6 @@ categories: [今夜の残業代行]
 difficulty: "夜勤（実践）"
 tags: [権限設定, settings.json, 安全]
 description: "Claude Codeの権限設定は、任せていい範囲を許可・確認・禁止の3つの箱に分けてsettings.jsonに書くことです。箱ごとの入れ方、仕分けの早見表と初期値の完成形、夜勤で止まらない設定までまとめました。"
-research:
-  query: "Claude Code 権限設定"
-  hypothesis: "「許可・確認・禁止の3箱に分ける」仕組み記事は、手順の具体性とコピペできる設定例が保存・スキを呼び、第2夜（雛形付き）と同型の実用記事として伸びる"
-  target_metric: "ビュー、スキ、保存（Web側では検索表示・AI引用も観測する）"
 faq:
   - q: "Claude Codeの権限設定はどこに書くのですか"
     a: "設定ファイル `settings.json` に書きます。個人の設定は `~/.claude/settings.json`、プロジェクトで共有する設定は `.claude/settings.json`、個人の上書きは `.claude/settings.local.json` です。セッションの中で `/permissions` と打てば、ダイアログで一覧と編集ができます。詳しくは本文の「権限設定はどこに書くのか」と、公式ドキュメント「設定ファイルと優先順位」（https://code.claude.com/docs/en/settings）をご覧ください。"
