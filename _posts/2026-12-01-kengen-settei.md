@@ -182,15 +182,17 @@ Claude Codeの公式ドキュメント（権限設定のページ）によると
 
 ## 参考リンク（一次情報）
 
-- Claude Code公式ドキュメント「権限設定」: https://code.claude.com/docs/en/permissions
-- Claude Code公式ドキュメント「設定ファイルと優先順位」: https://code.claude.com/docs/en/settings
-- Claude Code公式changelog: https://code.claude.com/docs/en/changelog
+- [Claude Code公式ドキュメント「権限設定」](https://code.claude.com/docs/en/permissions)
+- [Claude Code公式ドキュメント「設定ファイルと優先順位」](https://code.claude.com/docs/en/settings)
+- [Claude Code公式changelog](https://code.claude.com/docs/en/changelog)
+
+用途別に組み替えた版も用意しています。資料作成型・開発型・安全最優先型・夜勤型の設定一式と記入例をまとめた[権限設定テンプレ完全版（note・300円）](https://note.com/aizangyobu/n/nc13cd0665b5b)です。この記事の初期値で足りる方は、買う必要はありません。
 
 ## 関連記事
 
 - [第3夜「Planモードで『いきなり書き換え』を防ぐ」](https://aizangyobu.com/articles/plan-mode/) （計画の確認と権限の関係。書き換える前に段取りを見る仕組み）
 - [第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」](https://aizangyobu.com/articles/claude-md/) （秘密情報を読ませない約束事をCLAUDE.mdに書く話）
-- Zenn「Claude CodeのHooksでテストと整形を自動で回す」: https://zenn.dev/aizangyobu/articles/claude-code-hooks-jidouka （PreToolUseで危険なコマンドを止める、権限設定と組み合わせる仕組み）
+- [Zenn「Claude CodeのHooksでテストと整形を自動で回す」](https://zenn.dev/aizangyobu/articles/claude-code-hooks-jidouka) （PreToolUseで危険なコマンドを止める、権限設定と組み合わせる仕組み）
 
 次に読む：第6夜「[『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする](https://aizangyobu.com/articles/agent-skills/)」
 
