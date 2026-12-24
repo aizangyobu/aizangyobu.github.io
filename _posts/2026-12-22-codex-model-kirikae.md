@@ -2,6 +2,7 @@
 layout: post
 title: "CodexでGPT-5.6が自動で切り替わった：スレッドのモデルを確かめる仕組み｜第28夜"
 date: 2026-12-22
+updated: 2026-12-24
 categories: [今夜の残業代行]
 difficulty: "夜勤（実践）"
 tags: [Codex, GPT-5.6, モデル切替, スレッド]
