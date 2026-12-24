@@ -26,6 +26,7 @@ description: "AI残業部の部長の紹介。会社で仕事を任されすぎ�
 
 読んでくださる方を「部員」と呼んでいます。みなさんが自分の仕事で作った仕組みや、困りごとも、この部の大事な材料です。まずは気軽に、記事を読んでいってください。
 
+- 記事をはじめから: [第0夜「残業は、AIがする。AI残業部、はじめます」]({{ '/articles/hajimemasu/' | relative_url }}) → [第1夜「Claude Codeはじめの一歩」]({{ '/articles/hajime-no-ippo/' | relative_url }})
 - 記事の連載: [note（AI残業部）]({{ site.channels.note }})
 - 日々の実況: [X（AI残業部長）]({{ site.channels.x }})
 - まずは無料の雛形から: [CLAUDE.md雛形（無料版・BOOTH）]({{ site.channels.booth_item }})
