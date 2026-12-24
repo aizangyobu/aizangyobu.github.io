@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Claude Codeはじめの一歩：インストールから最初の依頼まで｜Claude Code第1夜"
+image: "/assets/images/ogp/hajime-no-ippo.png"
+image_alt: "「Claude Codeはじめの一歩：インストールから最初の依頼まで」のタイトル画像（AI残業部）"
 date: 2026-11-13
 categories: [今夜の残業代行]
 difficulty: "初夜勤（入門）"

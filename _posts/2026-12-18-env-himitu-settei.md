@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Claude Codeに.envを読ませない設定：.claudeignoreは効かない。4つの層と設定ファイル3点｜Claude Code第10夜"
+image: "/assets/images/ogp/env-himitu-settei.png"
+image_alt: "「Claude Codeに.envを読ませない設定：.claudeignoreは効かない。4つの層と設定ファイル3点」のタイトル画像（AI残業部）"
 date: 2026-12-18
 categories: [代行前の安全確認]
 difficulty: "夜勤（実践・信頼層）"

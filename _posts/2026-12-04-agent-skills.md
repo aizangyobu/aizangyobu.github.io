@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする｜Claude Code第6夜"
+image: "/assets/images/ogp/agent-skills.png"
+image_alt: "「『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする」のタイトル画像（AI残業部）"
 date: 2026-12-04
 categories: [今夜の残業代行]
 difficulty: "夜勤（実践）"

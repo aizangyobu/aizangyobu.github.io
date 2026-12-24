@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "スキルが壊れても、夜勤は黙っている：/statusの健康診断を週1回回す｜Claude Code第9夜"
+image: "/assets/images/ogp/status-shindan.png"
+image_alt: "「スキルが壊れても、夜勤は黙っている：/statusの健康診断を週1回回す」のタイトル画像（AI残業部）"
 date: 2026-12-15
 categories: [代行前の安全確認]
 difficulty: "夜勤（実践・信頼層）"

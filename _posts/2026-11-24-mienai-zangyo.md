@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "見えない残業を数える：セッション記録で残業時間を数える｜Claude Code第4夜"
+image: "/assets/images/ogp/mienai-zangyo.png"
+image_alt: "「見えない残業を数える：セッション記録で残業時間を数える」のタイトル画像（AI残業部）"
 date: 2026-11-24
 categories: [今夜の残業代行]
 difficulty: "夜勤（実践）"

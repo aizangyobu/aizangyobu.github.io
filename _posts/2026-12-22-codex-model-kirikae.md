@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "CodexでGPT-5.6が自動で切り替わった：スレッドのモデルを確かめる仕組み｜第28夜"
+image: "/assets/images/ogp/codex-model-kirikae.png"
+image_alt: "「CodexでGPT-5.6が自動で切り替わった：スレッドのモデルを確かめる仕組み」のタイトル画像（AI残業部）"
 date: 2026-12-22
 updated: 2026-12-24
 categories: [今夜の残業代行]
