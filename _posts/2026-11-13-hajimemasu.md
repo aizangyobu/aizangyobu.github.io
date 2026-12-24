@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "残業は、AIがする。AI残業部、はじめます｜Claude Code第0夜"
+image: "/assets/images/ogp/hajimemasu.png"
+image_alt: "「残業は、AIがする。AI残業部、はじめます」のタイトル画像（AI残業部）"
 date: 2026-11-13
 categories: [今夜の残業代行]
 difficulty: "初夜勤（入門）"

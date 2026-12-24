@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる｜Claude Code第7夜"
+image: "/assets/images/ogp/teiki-jikkou.png"
+image_alt: "「寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる」のタイトル画像（AI残業部）"
 date: 2026-12-08
 categories: [朝には終わってた]
 difficulty: "夜勤（実践）"

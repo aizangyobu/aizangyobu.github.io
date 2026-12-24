@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Claude Codeの権限設定：許可・確認・禁止の分け方｜Claude Code第5夜"
+image: "/assets/images/ogp/kengen-settei.png"
+image_alt: "「Claude Codeの権限設定：許可・確認・禁止の分け方」のタイトル画像（AI残業部）"
 date: 2026-12-01
 categories: [今夜の残業代行, 代行前の安全確認]
 difficulty: "夜勤（実践）"
