@@ -55,7 +55,7 @@ description: "残業は、AIがする。AI残業部は、Claude Codeで業務を
   <p>はじめての方は、<a href="{{ '/articles/hajimemasu/' | relative_url }}">第0夜「残業は、AIがする。AI残業部、はじめます」</a>からどうぞ。</p>
   {% if site.posts.size > 0 %}
   <ul class="post-list">
-    {% for post in site.posts limit: 10 %}
+    {% for post in site.posts %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <span class="post-list-meta">{{ post.date | date: "%Y年%-m月%-d日" }}／{{ post.categories | join: "・" }}</span>
