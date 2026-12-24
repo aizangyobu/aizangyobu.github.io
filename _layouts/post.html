@@ -25,7 +25,8 @@ layout: default
     {% for item in page.faq %}
     <div class="faq-item">
       <h3>{{ item.q | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</h3>
-      <p>{{ item.a | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</p>
+      {% assign faq_a = item.a | replace: "公式ドキュメント「設定ファイルと優先順位」（https://code.claude.com/docs/en/settings）", "[公式ドキュメント「設定ファイルと優先順位」](https://code.claude.com/docs/en/settings)" | replace: "公式ドキュメント「権限設定」（https://code.claude.com/docs/en/permissions）", "[公式ドキュメント「権限設定」](https://code.claude.com/docs/en/permissions)" | replace: "公式ドキュメント「Extend Claude with skills」（https://code.claude.com/docs/en/skills）", "[公式ドキュメント「Extend Claude with skills」](https://code.claude.com/docs/en/skills)" %}
+      <p>{{ faq_a | markdownify | replace: "<p>", "" | replace: "</p>", "" }}</p>
     </div>
     {% endfor %}
   </section>
