@@ -107,9 +107,9 @@ OSのスケジューラを使わず、Claude Codeのセッションの中で繰�
 
 ## 参考リンク（一次情報）
 
-- Claude Code公式ドキュメント「Run Claude Code programmatically」（`claude -p` の非対話実行、終了コード、`--allowedTools`、`--output-format`）: https://code.claude.com/docs/en/headless
-- Claude Code公式changelog（2026年11月20日分: 定期実行タスクと `/loop` の継続上限が7日から30日へ）: https://code.claude.com/docs/en/changelog
-- Claude Code公式ドキュメント「権限設定」: https://code.claude.com/docs/en/permissions
+- [Claude Code公式ドキュメント「Run Claude Code programmatically」（`claude -p` の非対話実行、終了コード、`--allowedTools`、`--output-format`）](https://code.claude.com/docs/en/headless)
+- [Claude Code公式changelog（2026年11月20日分: 定期実行タスクと `/loop` の継続上限が7日から30日へ）](https://code.claude.com/docs/en/changelog)
+- [Claude Code公式ドキュメント「権限設定」](https://code.claude.com/docs/en/permissions)
 - 仕様は更新されることがあるため、最新の内容は上記の公式ドキュメントで確認してください。
 
 次に読む：第8夜「[夜勤が『勝手に動いた』ら、どう気づくか：行動ログ3点セットの作り方](https://aizangyobu.com/articles/kodo-log/)」

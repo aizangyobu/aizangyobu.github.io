@@ -39,7 +39,9 @@ description: "残業は、AIがする。AI残業部は、Claude Codeで業務を
   <ul class="channel-list">
     <li><a href="{{ site.channels.note }}">note（AI残業部）</a><span class="channel-desc">記事の連載と、部員のみなさんとのやり取りの場です。</span></li>
     <li><a href="{{ site.channels.zenn_book }}">Zenn本『残業は、AIがする。 — Claude Code実践入門』</a><span class="channel-desc">Claude Codeの実践を一冊にまとめた本です（500円、はじめに〜第3章は無料）。</span></li>
+    <li><a href="{{ site.channels.zenn }}">Zenn（AI残業部）</a><span class="channel-desc">開発者向けの技術記事を置いています。</span></li>
     <li><a href="{{ site.channels.x }}">X（AI残業部長）</a><span class="channel-desc">日々の実況と、記事のお知らせです。</span></li>
+    <li><a href="{{ site.channels.threads }}">Threads（AI残業部）</a><span class="channel-desc">日々の実況と、記事のお知らせです。</span></li>
     <li><a href="{{ site.channels.youtube }}">YouTube（AI残業部）</a><span class="channel-desc">動画で手順を紹介するチャンネルです。</span></li>
     <li><a href="{{ site.channels.booth }}">BOOTH（AI残業部）</a><span class="channel-desc">テンプレートやチェックリストを置いています。まずは無料のものからどうぞ。</span></li>
     <li><a href="{{ site.channels.suzuri }}">SUZURI（AI残業部）</a><span class="channel-desc">部のグッズを置いています。着て、貼って、みんなで定時退社を目指しましょう。</span></li>
@@ -50,6 +52,7 @@ description: "残業は、AIがする。AI残業部は、Claude Codeで業務を
 
 <section class="latest">
   <h2>新着記事</h2>
+  <p>はじめての方は、<a href="{{ '/articles/hajimemasu/' | relative_url }}">第0夜「残業は、AIがする。AI残業部、はじめます」</a>からどうぞ。</p>
   {% if site.posts.size > 0 %}
   <ul class="post-list">
     {% for post in site.posts limit: 10 %}

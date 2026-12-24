@@ -127,8 +127,8 @@ CLAUDE.mdは、セッションのたびに必ず読み込まれます。入れ�
 
 ## 参考リンク（一次情報）
 
-- Claude Code公式ドキュメント「Extend Claude with skills」: https://code.claude.com/docs/en/skills
-- Agent Skills（オープン標準）: https://agentskills.io
+- [Claude Code公式ドキュメント「Extend Claude with skills」](https://code.claude.com/docs/en/skills)
+- [Agent Skills（オープン標準）](https://agentskills.io)
 
 ## 関連記事
 

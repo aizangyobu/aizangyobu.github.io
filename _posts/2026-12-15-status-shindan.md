@@ -150,8 +150,8 @@ System diagnosticsの欄がなければ、それで終わりです。「今週�
 
 ## 参考リンク（一次情報）
 
-- Claude Code公式ドキュメント「Changelog」（2026年11月17日分。`/status` に壊れたファイル・無視された設定・合わないフックの一覧が追加された変更）: https://code.claude.com/docs/en/changelog
-- Claude Code公式ドキュメント「Debug your configuration」（`/status` で読み込まれた設定の出所を確かめる方法、`/doctor`・`/context`・`/hooks` との使い分け）: https://code.claude.com/docs/en/debug-your-config
+- [Claude Code公式ドキュメント「Changelog」（2026年11月17日分。`/status` に壊れたファイル・無視された設定・合わないフックの一覧が追加された変更）](https://code.claude.com/docs/en/changelog)
+- [Claude Code公式ドキュメント「Debug your configuration」（`/status` で読み込まれた設定の出所を確かめる方法、`/doctor`・`/context`・`/hooks` との使い分け）](https://code.claude.com/docs/en/debug-your-config)
 - 仕様は更新されることがあるため、最新の内容は上記の公式ドキュメントで確認してください。
 
 ## 関連記事
@@ -162,7 +162,9 @@ System diagnosticsの欄がなければ、それで終わりです。「今週�
 
 ## 次回予告
 
-第10夜は「秘密情報を渡さないための .env と除外設定」を予定しています。権限で「読ませない」を決めた次は、秘密情報そのものを夜勤の手の届く場所に置かない話です。設定ファイルと除外の決めごとを、仕組みとしてまとめます。
+次に読む：第10夜「[Claude Codeに.envを読ませない設定：.claudeignoreは効かない。4つの層と設定ファイル3点](https://aizangyobu.com/articles/env-himitu-settei/)」
+
+権限で「読ませない」を決めた次は、秘密情報そのものを夜勤の手の届く場所に置かない話です。設定ファイルと除外の決めごとを、仕組みとしてまとめます。
 
 ---
 
