@@ -44,6 +44,7 @@ description: "残業は、AIがする。AI残業部は、Claude Codeで業務を
     <li><a href="{{ site.channels.threads }}">Threads（AI残業部）</a><span class="channel-desc">日々の実況と、記事のお知らせです。</span></li>
     <li><a href="{{ site.channels.youtube }}">YouTube（AI残業部）</a><span class="channel-desc">動画で手順を紹介するチャンネルです。</span></li>
     <li><a href="{{ site.channels.booth }}">BOOTH（AI残業部）</a><span class="channel-desc">テンプレートやチェックリストを置いています。まずは無料のものからどうぞ。</span></li>
+    <li><a href="{{ site.channels.ofuse }}">OFUSE（AI残業部）</a><span class="channel-desc">記事が役に立ったら、こちらから応援いただけます。読んで使ってもらえるだけでも十分です。</span></li>
     <li><a href="{{ site.channels.suzuri }}">SUZURI（AI残業部）</a><span class="channel-desc">部のグッズを置いています。着て、貼って、みんなで定時退社を目指しましょう。</span></li>
   </ul>
 </section>
