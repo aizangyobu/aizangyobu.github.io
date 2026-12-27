@@ -196,6 +196,9 @@ Claude Codeの公式ドキュメント（権限設定のページ）によると
 - [第2夜「CLAUDE.mdに何を書くか：そのまま使える雛形付き」](https://aizangyobu.com/articles/claude-md/) （秘密情報を読ませない約束事をCLAUDE.mdに書く話）
 - [Zenn「Claude CodeのHooksでテストと整形を自動で回す」](https://zenn.dev/aizangyobu/articles/claude-code-hooks-jidouka) （PreToolUseで危険なコマンドを止める、権限設定と組み合わせる仕組み）
 
+- [第10夜「Claude Codeに.envを読ませない設定」](https://aizangyobu.com/articles/env-himitu-settei/) （権限で止める先にある、秘密情報の置き場所そのものの話）
+- [第11夜「Claude Codeのプロンプトインジェクション対策」](https://aizangyobu.com/articles/prompt-injection-taisaku/) （読む文章に紛れ込む指示を、権限とフックで止める話）
+
 次に読む：第6夜「[『毎月同じ書類』をスキル化する：Agent Skillsで月次報告を呼ぶだけにする](https://aizangyobu.com/articles/agent-skills/)」
 
 ---

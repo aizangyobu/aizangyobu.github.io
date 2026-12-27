@@ -114,6 +114,11 @@ OSのスケジューラを使わず、Claude Codeのセッションの中で繰�
 - [Claude Code公式ドキュメント「権限設定」](https://code.claude.com/docs/en/permissions)
 - 仕様は更新されることがあるため、最新の内容は上記の公式ドキュメントで確認してください。
 
+## 関連記事
+
+- [第5夜「Claude Codeの権限設定：許可・確認・禁止の分け方」](https://aizangyobu.com/articles/kengen-settei/) （人がいない時間に回す前提になる、任せる範囲の線引き）
+- [第10夜「Claude Codeに.envを読ませない設定」](https://aizangyobu.com/articles/env-himitu-settei/) （夜の実行で秘密情報に触れさせないための置き場所の話）
+
 次に読む：第8夜「[夜勤が『勝手に動いた』ら、どう気づくか：行動ログ3点セットの作り方](https://aizangyobu.com/articles/kodo-log/)」
 
 ---

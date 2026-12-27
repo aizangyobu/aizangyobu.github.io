@@ -227,7 +227,7 @@ OSレベルで止めたいときは、サンドボックスです。公式は、
 
 [Zenn本『残業は、AIがする。 — Claude Code実践入門』](https://zenn.dev/aizangyobu/books/ai-zangyo-claude-code)
 
-権限（第5夜）、行動ログ（第8夜）、健康診断（第9夜）、そして今回の除外設定と、安全に任せるための部品を1つずつ積んでいく連載です。
+権限（第5夜）、[行動ログ（第8夜）](https://aizangyobu.com/articles/kodo-log/)、健康診断（第9夜）、そして今回の除外設定と、安全に任せるための部品を1つずつ積んでいく連載です。
 
 ---
 
