@@ -322,6 +322,8 @@ Codexのスレッドの一覧と、新しいモデルを試す仕組みを作っ
 - [第9夜「スキルが壊れても、夜勤は黙っている：/statusの健康診断を週1回回す」](https://aizangyobu.com/articles/status-shindan/) （壊れた設定に気づく、週1回の健康診断）
 - [第10夜「Claude Codeに.envを読ませない設定：.claudeignoreは効かない。4つの層と設定ファイル3点」](https://aizangyobu.com/articles/env-himitu-settei/) （秘密情報を夜勤の手の届く場所に置かない設定）
 
+- [第7夜「寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる」](https://aizangyobu.com/articles/teiki-jikkou/) （人が見ていない時間に回すほど、モデルの変化にも気づきにくくなります）
+
 ## 次回予告
 
 第11夜「[Claude Codeのプロンプトインジェクション対策：悪意ある指示ファイルには約50%の試行で従った実測と、分ける・見つける・止める3つの仕掛け](https://aizangyobu.com/articles/prompt-injection-taisaku/)」も公開しました。モデル切替の備えの次は、ファイルやWebページに紛れ込んだ指示に夜勤を従わせない仕掛けの話です。

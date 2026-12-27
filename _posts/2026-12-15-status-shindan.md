@@ -162,6 +162,8 @@ System diagnosticsの欄がなければ、それで終わりです。「今週�
 - [第7夜「寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる」](https://aizangyobu.com/articles/teiki-jikkou/) （夜に回す仕組み）
 - [第8夜「夜勤が『勝手に動いた』ら、どう気づくか：行動ログ3点セットの作り方」](https://aizangyobu.com/articles/kodo-log/) （確かめる仕組みと、記録の置き場所）
 
+- [第28夜「CodexでGPT-5.6が自動で切り替わった」](https://aizangyobu.com/articles/codex-model-kirikae/) （設定だけでなく、使っているモデル自体の変化に気づく仕組み）
+
 ## 次回予告
 
 次に読む：第10夜「[Claude Codeに.envを読ませない設定：.claudeignoreは効かない。4つの層と設定ファイル3点](https://aizangyobu.com/articles/env-himitu-settei/)」

@@ -138,6 +138,9 @@ CLAUDE.mdは、セッションのたびに必ず読み込まれます。入れ�
 - [第3夜「Planモードで『いきなり書き換え』を防ぐ」](https://aizangyobu.com/articles/plan-mode/) （手順を渡す前に段取りを確認する仕組み。スキルを呼ぶ前の確認にも使える）
 - [第5夜「Claude Codeの権限設定：許可・確認・禁止の分け方」](https://aizangyobu.com/articles/kengen-settei/) （2026-12-01公開。スキルを任せる範囲の土台）
 
+- [第9夜「スキルが壊れても、夜勤は黙っている」](https://aizangyobu.com/articles/status-shindan/) （作ったスキルが壊れていないか、週1回確かめる健康診断）
+- [第11夜「Claude Codeのプロンプトインジェクション対策」](https://aizangyobu.com/articles/prompt-injection-taisaku/) （他人のスキルや指示ファイルを取り込むときの見分け方）
+
 次に読む：第7夜「[寝ている間に終わらせる：夜の定期実行で議事録と下調べを済ませる](https://aizangyobu.com/articles/teiki-jikkou/)」
 
 ---
